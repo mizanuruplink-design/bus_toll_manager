@@ -1,0 +1,50 @@
+name: bus_toll_manager
+description: A new Flutter project for managing office bus toll expenses and employee collections.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase Core (Auth এর সাথে সামঞ্জস্য রাখতে ^3.0.0 সিরিজ ব্যবহার করা হয়েছে)
+  firebase_core: ^3.10.1
+
+  # Firebase Authentication
+  firebase_auth: ^5.4.1
+  shared_preferences: ^2.2.0
+
+  # Realtime Database (সর্বশেষ স্ট্যাবল ভার্সন)
+  firebase_database: ^11.0.0
+
+  # Date formatting
+  intl: ^0.19.0
+
+  # Google Fonts
+  google_fonts: ^6.1.0
+
+  # Icon customization
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/

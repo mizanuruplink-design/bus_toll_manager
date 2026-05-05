@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "289466995222",
+    "firebase_url": "https://bustollmanager-default-rtdb.firebaseio.com",
+    "project_id": "bustollmanager",
+    "storage_bucket": "bustollmanager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289466995222:android:7d9b38030b9e2cf9aedb37",
+        "android_client_info": {
+          "package_name": "com.example.bus_toll_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXVr8f5a0f7eyXKs7yTidPrRCXVsD_kkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
